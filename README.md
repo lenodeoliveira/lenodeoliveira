@@ -57,7 +57,6 @@ Current goal:
 
 | Track | Progress |
 | --- | --- |
-| AWS Solutions Architect Associate | `█████░░░░░` 50% |
 | AI Engineering | `████░░░░░░` 35% |
 | Machine Learning | `███░░░░░░░` 30% |
 | English (A2 → B2) | `██████░░░░` 60% |
@@ -66,9 +65,11 @@ Current goal:
 
 ## Certifications
 
+[![AWS Certified Solutions Architect – Associate](https://images.credly.com/size/160x160/images/0e284c3f-5164-4b21-8660-0d84737941bc/image.png)](https://www.credly.com/badges/95df2635-d220-4d8c-b7aa-526de1568cec/public_url)
+
 | Certification | Status |
 |---------------|--------|
-| AWS Solutions Architect Associate | In Progress |
+| [AWS Certified Solutions Architect – Associate](https://www.credly.com/badges/95df2635-d220-4d8c-b7aa-526de1568cec/public_url) | Earned · Sep 2026 |
 | AWS Developer Associate | Planned |
 | AI Engineering Studies | In Progress |
 
