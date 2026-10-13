@@ -3,7 +3,7 @@
 ```bash
 $ whoami
 
-Software Engineer
+Senior Software Engineer | AWS Certified Solutions Architect – Associate
 
 6+ years building scalable software and cloud solutions.
 
