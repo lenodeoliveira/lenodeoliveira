@@ -16,6 +16,11 @@ Specialized in:
 
 Current goal:
 - Becoming a Cloud & Software Architect.
+
+Hobbies
+- 🏊
+- 🎹
+- 🏃
 ```
 
 ---
